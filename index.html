@@ -13,7 +13,7 @@
     <title>Сучасна пекарня</title>
 </head>
 <body>
-    <header>
+    <header class="header">
         <div class="container">
             <div class="header-container">
             <nav class="header-nav">
@@ -35,7 +35,7 @@
                 </li>
              </ul>
              </nav>
-             <button type="button" class="button">
+             <button type="button" class="button modal-button-open">
                 Замовити дзвінок
             </button>
             </div>
@@ -85,7 +85,8 @@
         </section>
         <section class="section" id="chefs-section">
             <div class="container">
-                <h2 class="chefs-title section-title centered">Наші найкращі <span class="accent">шеф-кухарі</span></h2>
+                <h2 class="chefs-title section-title centered">Наші найкращі <br>
+                    <span class="accent">шеф-кухарі</span></h2>
             <ul class="chefs-list">
                 <li class="chefs-item">
                     <article class="chefs-card">
@@ -196,7 +197,7 @@
                         </article>
                     </li>
                 </ul>
-                <button class="carousel-button" type="button">
+                <button class="carousel-button next" type="button">
                     <svg class="formats-arrow">
                         <use href="./img/svg-sprite.svg#icon-arrow"></use>
                     </svg>
@@ -286,5 +287,15 @@
             </div>
         </div>
     </footer>
+
+    <div class="backdrop">
+        <div class="modal">
+            <button class="modal-button-close" type="button">
+                Close
+            </button>
+        </div>
+    </div>
+
+    <script src="./js/modal.js"></script>
 </body>
 </html>
