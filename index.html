@@ -213,7 +213,26 @@
                         <p>
                             Заповни форму, щоб ми звʼязались з тобою!
                         </p>
-                        <!-- Contact Form -->
+                        <form name="contacts-form" autocomplete="off">
+                            <div class="field-form">
+                                <label class="label-form visually-hidden" for="user-name">Ім’я</label>
+                                <input class="input-form" placeholder="Ім’я" type="text" id="user-name" name="user-name">
+                            </div>
+
+                            <div class="field-form">
+                                <label class="label-form visually-hidden" for="user-phone">Телефон</label>
+                                <input class="input-form" placeholder="Телефон" type="tel" id="user-phone" name="user-phone">
+                            </div>
+
+                            <div class="field-form">
+                                    <label class="label-form visually-hidden" for="user-mail">Електронна пошта</label>
+                                    <input class="input-form" placeholder="Електронна пошта" type="email" id="user-mail" name="user-mail">
+                            </div>
+
+                            <button class="form-button button" type="submit">Замовити дзвінок</button>
+                            <p class="policy-form">Натискаючи на кнопку я погоджуюсь з 
+                            <a class="policy-link" href="#">політикою конфіденційності</a></p>
+                        </form>
                     </div>
                     <iframe class="contact-map" 
                     src="https://www.google.com/maps/embed?pb=!1m18!1m12!1m3!1d2540.1636304352924!2d30.488698376412156!3d50.456677571593126!2m3!1f0!2f0!3f0!3m2!1i1024!2i768!4f13.1!3m3!1m2!1s0x40d4ce637c006b2d%3A0xaf86385f19996ff0!2sSichovykh%20Striltsiv%20St%2C%2054%2C%20Kyiv%2C%20Ukraine%2C%2002000!5e0!3m2!1sen!2ssk!4v1794733849195!5m2!1sen!2ssk" 
@@ -288,11 +307,33 @@
         </div>
     </footer>
 
-    <div class="backdrop">
+    <div class="backdrop is-hidden">
         <div class="modal">
             <button class="modal-button-close" type="button">
                 Close
             </button>
+            <h2>Замовити дзвінок</h2>
+            <p>Залишіть заявку та наш спеціаліст зв'яжеться з Вами!</p>
+            <form name="contact-modal-form" autocomplete="off">
+                <div class="field-form">
+                    <label class="label-form visually-hidden" for="user-name">Ім’я</label>
+                    <input class="input-form" placeholder="Ім’я" type="text" id="user-name" name="user-name" required minlength="2" maxlength="20">
+                </div>
+
+                <div class="field-form">
+                    <label class="label-form visually-hidden" for="user-phone">Телефон</label>
+                    <input class="input-form" placeholder="Телефон" type="tel" id="user-phone" name="user-phone" required pattern="^\+[0-9]{12}">
+                </div>
+
+               <div class="field-form">
+                    <label class="label-form visually-hidden" for="user-mail">Електронна пошта</label>
+                    <input class="input-form" placeholder="Електронна пошта" type="email" id="user-mail" name="user-mail required">
+               </div>
+
+                <button class="form-button button" type="submit" >Замовити дзвінок</button>
+                <p class="policy-form">Натискаючи на кнопку я погоджуюсь з 
+                <a class="policy-link" href="#">політикою конфіденційності</a></p>
+            </form>
         </div>
     </div>
 
