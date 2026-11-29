@@ -1,0 +1,26 @@
+@import './utils/fonts';
+@import './utils/variables';
+@import './base';
+@import './utils/texts';
+@import './utils/utils';
+@import './utils/mixins';
+
+@import './components/buttons';
+@import './components/carousel-buttons';
+@import './components/chef-cards';
+@import './components/formats-card';
+@import './components/input';
+@import './components/links';
+
+@import './layout/address-section';
+@import './layout/advantages-section';
+@import './layout/chefs-section';
+@import './layout/contacts-section';
+@import './layout/footer-section';
+@import './layout/formats-section';
+@import './layout/header';
+@import './layout/hero-section';
+@import './layout/modal';
+@import './layout/policy-terms';
+@import './layout/section';
+@import './layout/traditions-section';
